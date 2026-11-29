@@ -360,3 +360,19 @@ El historial de commits, ramas y pull requests permite consultar la evolución d
 Este proyecto tiene fines exclusivamente académicos.
 
 Los datos utilizados provienen del Banco Central de Chile y FRED. Los resultados obtenidos corresponden a estimaciones propias y no constituyen pronósticos oficiales ni recomendaciones de política económica.
+
+
+## Validación y reproducibilidad del Hito 3
+
+Como parte de la revisión final del proyecto, se realizaron dos comprobaciones independientes:
+
+- **Marco Garrido:** verificación de la extracción de datos oficiales y del indicador de inflación de octubre de 2026.
+- **Gonzalo Mendoza:** validación de las métricas de evaluación, los horizontes predictivos y las proyecciones finales.
+
+La documentación de estas comprobaciones se encuentra en:
+
+- [Prueba de reproducibilidad](docs/reproducibilidad_hito3.md)
+- [Validación de modelos](docs/validacion_modelos_hito3.md)
+- [Notebook de validación](notebooks/validacion_gonzalo.ipynb)
+
+Para reproducir el análisis, se recomienda comenzar con una base de datos SQLite limpia y realizar la descarga mediante las APIs oficiales, sin utilizar el modo DEMO. La reproducción independiente completa de los modelos y el dashboard queda pendiente.
