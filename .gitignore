@@ -1,17 +1,27 @@
-# Credenciales - NUNCA subir
+# Credenciales - nunca subir
 .env
+.env.*
+!.env.example
 
-# Base de datos local y datos descargados
+# Bases de datos locales y respaldos
 data/*.db
+data/*.db-*
 data/*.csv
 !data/.gitkeep
 
-# Python
+# Archivos temporales de Python
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 venv/
 .venv/
 
-# Power BI (el .pbix final SI se entrega, pero via la entrega oficial)
+# Configuracion local del editor
+.vscode/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Respaldos de Power BI
 *.pbix.bak
